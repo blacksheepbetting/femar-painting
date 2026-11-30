@@ -10,7 +10,7 @@ The shareable proposal preview retains a noindex setting and is available to any
 - Original service categories (Painting, Surface Preparation & Restoration, Specialty Coatings & Finishes); founder story; service area; FAQ.
 - Filterable inspiration gallery with keyboard-accessible image dialog.
 - Responsive navigation, click-to-call/email links, mobile contact bar.
-- Estimate form with native validation and an explicit demonstration result. **It does not send, save, or email submissions.**
+- Estimate form with native validation that prepares an email draft addressed to `federico@femarpaints.com`. Visitors must send it from their email app; the website does not submit or store requests automatically.
 - Search engine indexing disabled for the concept.
 
 ## Run locally
@@ -52,7 +52,7 @@ Business facts were taken from [femarpainting.com](https://femarpainting.com/) o
 
 Status: Under Review. This website concept supports Phase 1 of Bridge Pointe's framework; it is not a complete marketing engagement.
 
-- **Bridge Pointe:** replace photos, approve final copy with client, connect the estimate form to an approved email/CRM destination, add spam controls and delivery/error handling, validate lead receipt, and configure hosting/domain and appropriate analytics after approval.
+- **Bridge Pointe:** replace remaining stock photos, approve final copy with the client, connect the estimate form to automatic email delivery or an approved CRM, add spam controls and delivery/error handling, validate lead receipt, and configure hosting/domain and appropriate analytics after approval.
 - **Client:** provide approved project images and permission to use them; confirm services, service area, hours, contact details, and operating process; approve public copy; identify the person responsible for responding to leads.
 - **Both:** agree on scope, timing, integration providers, third-party costs, privacy copy, and launch approval. No pricing or launch date is assumed.
 - **Phase 2 readiness:** activate campaigns only after capture, follow-up, website, budget, and fulfillment capacity are ready.
